@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Amit Hasan Mahim 👋
 
-<!--
-**ahmahim007/ahmahim007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Creator of **Yura AI** — Your Personal Voice-First AI Assistant
 
-Here are some ideas to get you started:
+I build real-time voice AI assistants, cross-platform desktop automation tools, and creative software inspired by space & black holes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### ✦ Featured Project: [Yura AI (`v1.4`)](https://github.com/ahmahim007/Yura-AI-Download)
+- **Real-Time Voice Conversation:** Powered by Gemini Live API with Apple FaceTime-grade hardware echo cancellation (`VoiceProcessingIO`) and patient natural turn-taking.
+- **9 Switchable Persona Modes:** Best Friend, JARVIS Executive, Caring Mother, Strict Coach, Creative Director, Study Mentor, Roast Comedy, Late-Night Zen, and Custom Mode.
+- **Cross-Platform Desktop Control:** Native macOS & Windows always-on-top floating 3D Saturn Black Hole overlay, Brave/Chrome/Edge/Safari automation, and autonomous multi-AI deliverable workflows.
+- **Available For:** macOS (`.dmg`) & Windows (`.exe` / Portable `.zip`) → [**Download Latest Release (`v1.4`)**](https://github.com/ahmahim007/Yura-AI-Download/releases/latest)
+
+---
+
+### 🛠 Tech Stack
+`Python` · `Swift / Cocoa / CoreAudio` · `Windows Win32 / GDI+` · `Gemini Live API` · `HTML5 Canvas` · `SQLite`
+
+### 📫 Connect
+- **Facebook:** [facebook.com/ayans.fuego](https://www.facebook.com/ayans.fuego)
+- **GitHub:** [@ahmahim007](https://github.com/ahmahim007)
